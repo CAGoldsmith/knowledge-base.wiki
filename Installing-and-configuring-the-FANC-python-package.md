@@ -23,5 +23,5 @@ pip install nglui=="3.7.2"
 py
 import fanc
 ```
-4. Add your credentials using the command: 'fanc.save_cave_credentials("THE API KEY YOU COPIED")'
+4. Add your credentials using the command: `fanc.save_cave_credentials("THE API KEY YOU COPIED")`
  
