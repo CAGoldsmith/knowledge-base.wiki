@@ -46,3 +46,6 @@ source /c/Users/<XX>/.venv/venv-for-virtualenvwrapper/scripts/virtualenvwrapper.
 ```
 4. Run the command `source ~/.bashrc` to apply these changes without restarting the terminal.
     * After reopening the terminal for the first time, you may see the message: `WARNING: Found ~/.bashrc but no ~/.bash_profile, ~/.bash_login or ~/.profile.` This is ok, as Git for Windows will simply create a `~/.bash_profile` file for you.
+
+## Potentially useful resources
+[https://www.w3tutorials.net/blog/git-for-windows-bashrc-or-equivalent-configuration-files-for-git-bash-shell/](.bashrc file in Windows)
