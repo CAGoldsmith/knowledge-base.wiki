@@ -11,3 +11,17 @@ pip install py-cpuinfo
 
 3. Install [HDF5](https://www.hdfgroup.org/solutions/hdf5/)
 
+## Install the `fanc` package
+1. Run `pip install fanc-fly` in your virtual environment using the GitBash terminal
+2. Uninstall the `nglui` package and reinstall an earlier version. Otherwise importing fanc later won't work, as they've changed crucial parameter names in the 4.0 version.
+```
+pip uninstall nglui
+pip install nglui=="3.7.2"
+``` 
+3. Use the following lines in Bash to begin working with `fanc`:
+```
+py
+import fanc
+```
+4. Add your credentials using the command: 'fanc.save_cave_credentials("THE API KEY YOU COPIED")'
+ 
