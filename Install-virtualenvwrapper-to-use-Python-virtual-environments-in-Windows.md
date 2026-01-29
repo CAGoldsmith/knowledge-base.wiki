@@ -2,6 +2,9 @@
 * [Git for Windows](https://git-scm.com/install/windows) installed
 * [Python](https://www.python.org/downloads/windows/) installed
 
+> [!IMPORTANT]
+> Python version must be 3.12 to work with the FANC package. Using 3.14 will cause install to fail.
+
 ## Figure out what version of python is installed
 1. Open a Git terminal by right clicking in a folder in the File Explorer, choosing "Show more options" (Win11 only), then choosing "Git Bash Here".
 2. Enter `python` then press Tab twice to bring up a list of all of the versions installed.
