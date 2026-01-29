@@ -15,7 +15,7 @@ cd ~
 mkdir .venv
 cd .venv
 /c/Users/clari/AppData/Local/Python/bin/python3.14 -m venv venv-for-virtualenvwrapper
-source venv-for-virtualenvwrapper/bin/activate
+source venv-for-virtualenvwrapper/scripts/activate
 ```
 After this completes, the env name should be listed above the computer information in the terminal prompt, so you should see something like: 
 ```python
