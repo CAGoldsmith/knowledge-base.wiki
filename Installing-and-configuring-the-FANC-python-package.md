@@ -25,6 +25,13 @@ import fanc
 ```
 4. Add your credentials using the command: `fanc.save_cave_credentials("THE API KEY YOU COPIED")`
 
+## Install `elastix`
+1. Run `pip install transformix`
+2. Download ZIP of elastix from the [releases page](https://github.com/SuperElastix/elastix/releases)
+3. Extract the ZIP file to a folder of your choosing
+4. Add the folder location to the "Path" System Environmental Variable. 
+
+
 ## Additional resources
 [Install instructions from FANC Git](https://github.com/htem/FANC_auto_recon)
  
