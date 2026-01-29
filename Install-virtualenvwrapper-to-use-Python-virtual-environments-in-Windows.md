@@ -49,3 +49,4 @@ source /c/Users/<XX>/.venv/venv-for-virtualenvwrapper/scripts/virtualenvwrapper.
 
 ## Potentially useful resources
 [About .bashrc files in Windows](https://www.w3tutorials.net/blog/git-for-windows-bashrc-or-equivalent-configuration-files-for-git-bash-shell/)
+[How to Set Up mkvirtualenv on Windows](https://blog.shadowcoding.com/blog/mkvritualenv-windows-setup/)
