@@ -24,4 +24,7 @@ py
 import fanc
 ```
 4. Add your credentials using the command: `fanc.save_cave_credentials("THE API KEY YOU COPIED")`
+
+## Additional resources
+[Install instructions from FANC Git](github.com/htem/FANC_auto_recon?tab=readme-ov-file#fanc_auto_recon)
  
