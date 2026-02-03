@@ -37,6 +37,7 @@ import fanc
 ```
 import flybrains
 flybrains.download_jrc_vnc_transforms()
+flybrains.register_transforms()
 ```
 
 ## Additional resources
