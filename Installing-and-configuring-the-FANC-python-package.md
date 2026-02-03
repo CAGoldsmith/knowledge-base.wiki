@@ -13,7 +13,13 @@ pip install vtk
 3. Install [HDF5](https://www.hdfgroup.org/solutions/hdf5/)
 
 ## Install the `fanc` package
-1. Run `pip install fanc-fly` in your virtual environment using the GitBash terminal
+1. The best way to do this is to install the package via a cloned Git repo. To do so, follow these steps in a GitBash terminal:
+```
+cd ~/repos  # or wherever you keep your repos
+git clone https://github.com/htem/FANC_auto_recon.git
+cd FANC_auto_recon
+pip install -e .
+```
 2. Uninstall the `nglui` package and reinstall an earlier version. Otherwise importing fanc later won't work, as they've changed crucial parameter names in the 4.0 version.
 ```
 pip uninstall nglui
