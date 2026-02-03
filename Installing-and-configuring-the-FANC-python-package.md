@@ -31,6 +31,9 @@ import fanc
 3. Extract the ZIP file to a folder of your choosing
 4. Add the folder location to the "Path" System Environmental Variable. 
 
+## Ensure colormip export runs properly
+1. Run `pip install scikit-image`
+2.
 
 ## Additional resources
 [Install instructions from FANC Git](https://github.com/htem/FANC_auto_recon)
