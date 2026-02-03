@@ -6,6 +6,7 @@ pip install numexpr
 pip install numpy
 pip install packaging
 pip install py-cpuinfo
+pip install vtk
 ```
 2. Install the most recent version of Visual Studio Build Tools using the [Visual Studio Installer](https://visualstudio.microsoft.com/visual-cpp-build-tools/) by checking the 'Desktop development with C++' workflow during install.
 
