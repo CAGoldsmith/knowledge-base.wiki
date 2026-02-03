@@ -33,7 +33,11 @@ import fanc
 
 ## Ensure colormip export runs properly
 1. Run `pip install scikit-image`
-2.
+2. Go into Python then run the following commands:
+```
+import flybrains
+flybrains.download_jrc_vnc_transforms()
+```
 
 ## Additional resources
 [Install instructions from FANC Git](https://github.com/htem/FANC_auto_recon)
