@@ -32,7 +32,7 @@ import banc
 
 5. Add your credentials to the `global.daf-apis.com-cave-secret.json` file in the `~/.cloudvolume/secrets` directory by copying the existing token to a   "brain_and_nerve_cord" variable. If working with FANC and the BANC, the file should look something like this:
 ```
-{"fanc_production_mar2021": "<TOKEN>", "brain_and_nerve_cord": "<TOKEN>", "tsoken":"<TOKEN>"}
+{"fanc_production_mar2021": "<TOKEN>", "brain_and_nerve_cord": "<TOKEN>", "token":"<TOKEN>"}
 ```
 6. Install `elastix` by running `pip install transformix'. If this is your first connectome package, additionally complete Steps 2-3 of the `elastix` section of the FANC install instructions.
 
