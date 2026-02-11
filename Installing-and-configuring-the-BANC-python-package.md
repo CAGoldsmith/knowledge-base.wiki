@@ -5,8 +5,8 @@
 1. Install the package via the cloned Git repo:
 ```
 cd ~/repos  # or wherever you keep your repos
-git clone https://github.com/htem/FANC_auto_recon.git
-cd FANC_auto_recon
+git clone https://github.com/jasper-tms/BANC-fly-connectome.git
+cd BANC-fly-connectome
 pip install -e .
 ```
 
