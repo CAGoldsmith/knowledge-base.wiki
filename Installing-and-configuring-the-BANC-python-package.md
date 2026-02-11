@@ -36,7 +36,7 @@ import banc
 ```
 6. Install `elastix` by running `pip install transformix`. If this is your first connectome package, additionally complete Steps 2-3 of the `elastix` section of the FANC install instructions.
 
-7. Run `pip install scikit-image`. If this is your first connectome package, additionally complete Step 2 of the `Ensure colormip export runs properly` section of the FANC install instructions.
+7. Run `pip install scikit-image`. If this is your first connectome package, additionally complete Step 2 of the **Ensure colormip export runs properly** section of the FANC install instructions.
 
 ## Repair links 
 1. Go to `/banc/transforms/transform_parameters` in the BANC repo folder in the GitBash terminal using `cd`
