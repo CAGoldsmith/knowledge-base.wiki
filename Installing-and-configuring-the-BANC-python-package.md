@@ -16,7 +16,7 @@ pip uninstall nglui
 pip install nglui=="3.7.2"
 ```
 
-3. Install ipython using 'pip install ipython'
+3. Install ipython using `pip install ipython`
 
 4. To interact with the package, use the lines:
 ```
