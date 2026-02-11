@@ -18,6 +18,12 @@ pip install nglui=="3.7.2"
 
 3. Install ipython using `pip install ipython`
 
+4. Repair the link to the `banc` by entering:
+```
+rm banc
+ln -s fanc banc
+```
+
 4. To interact with the package, use the lines:
 ```
 ipython
