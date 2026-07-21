@@ -10,6 +10,8 @@
 pip install napari[all]
 pip install napari-itk-io #Used to read .nrrd files
 ```
+   * If you also want to be able to open a collection of .tif files, install `napari-ome-tif-reader` from [this GitHub repo](https://github.com/jasper-tms/napari-ome-tiff-reader)
+
 3. To run napari, just type `napari` in GitBash
 
 ## Typical Workflow
